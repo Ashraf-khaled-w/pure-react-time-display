@@ -17,8 +17,6 @@ This project demonstrates:
 ```
 01-pure-react/
 ├── index.html          # Main application file
-├── final/
-│   └── index.html      # Final reference implementation
 └── README.md           # This file
 ```
 
